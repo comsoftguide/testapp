@@ -1,0 +1,56 @@
+[
+  {
+    "id": "src-001",
+    "name": "News API Global",
+    "url": "https://api.newsapi.org/v2/top-headlines",
+    "type": "REST"
+  },
+  {
+    "id": "src-002",
+    "name": "Weather Stack",
+    "url": "https://api.weatherstack.com/current",
+    "type": "JSON"
+  },
+  {
+    "id": "src-003",
+    "name": "CoinGecko V3",
+    "url": "https://api.coingecko.com/api/v3/coins/markets",
+    "type": "Crypto"
+  },
+  {
+    "id": "src-004",
+    "name": "The Dog API",
+    "url": "https://api.thedogapi.com/v1/images/search",
+    "type": "Public"
+  },
+  {
+    "id": "src-005",
+    "name": "JSONPlaceholder Test",
+    "url": "https://jsonplaceholder.typicode.com/posts",
+    "type": "Development"
+  },
+  {
+    "id": "src-006",
+    "name": "GitHub User Service",
+    "url": "https://api.github.com/users",
+    "type": "REST"
+  },
+  {
+    "id": "src-007",
+    "name": "PokeAPI Engine",
+    "url": "https://pokeapi.co/api/v2/pokemon",
+    "type": "Static"
+  },
+  {
+    "id": "src-008",
+    "name": "Open Library Data",
+    "url": "https://openlibrary.org/search.json",
+    "type": "JSON"
+  },
+  {
+    "id": "src-010",
+    "name": "NASA Astronomy Feed",
+    "url": "https://api.nasa.gov/planetary/apod",
+    "type": "Scientific"
+  }
+]
